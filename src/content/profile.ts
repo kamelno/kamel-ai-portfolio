@@ -34,7 +34,7 @@ export const profile = {
 
   links: {
     github: "https://github.com/kamelno",
-    linkedin: "https://www.linkedin.com/in/kamel-mohamed-2a50a13a3",
+    linkedin: "https://www.linkedin.com/in/kamel-mohamed-ai",
     upwork: "https://www.upwork.com/freelancers/~0116d922fc16d0c6a3",
     /**
      * Public contact email. Left empty on purpose until the owner confirms

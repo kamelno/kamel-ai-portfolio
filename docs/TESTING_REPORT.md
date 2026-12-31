@@ -56,7 +56,7 @@ Local-server numbers exclude real CDN latency. Measure again on the deployed URL
 ## Manual verification
 
 - **Upwork link:** opened in a browser. It shows "Kamel M., AI Automation Developer | n8n, Python & FastAPI | WhatsApp & CRM Bots", Suez, Egypt.
-- **LinkedIn link:** LinkedIn shows its sign-in wall to logged-out visitors, so the profile content could not be confirmed. The URL is exactly the one the owner provided.
+- **LinkedIn link:** LinkedIn shows its sign-in wall to logged-out visitors, so automated checks cannot confirm it. The first address supplied (`/in/kamel-mohamed-2a50a13a3`) turned out to be dead; on 31 Dec 2026 the owner confirmed `/in/kamel-mohamed-ai`, which matches the website field on his GitHub profile.
 - **Coursera certificate** `coursera.org/verify/6DHPA5PZRGS5`: HTTP 200.
 - **Restaurant assistant** (source project, cloned fresh): `pytest -q` gave **116 passed**, matching the claim on the site. It ran locally in demo mode for the screenshot and video.
 

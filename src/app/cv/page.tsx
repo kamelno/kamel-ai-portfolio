@@ -44,7 +44,7 @@ export default function CvPage() {
           </p>
           <p className="mt-2 text-muted">
             {profile.location}
-            {profile.links.email ? ` | ${profile.links.email}` : ""} | github.com/kamelno | linkedin.com/in/kamel-mohamed-2a50a13a3
+            {profile.links.email ? ` | ${profile.links.email}` : ""} | github.com/kamelno | linkedin.com/in/kamel-mohamed-ai
           </p>
         </header>
 
