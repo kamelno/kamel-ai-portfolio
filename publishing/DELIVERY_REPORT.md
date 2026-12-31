@@ -24,9 +24,14 @@ Date: 31 December 2026
 - **LinkedIn package:** two headline options, About, Featured, banner, skills, certification entry, announcement post (`linkedin-content/`).
 - **Upwork package:** overview refresh, 3 portfolio items within the field limits, thumbnails, 15 skills (`upwork-content/`).
 
+## Live deployment (verified 31 Dec 2026)
+
+- **Live site:** https://kamel-ai-portfolio.vercel.app, HTTPS with HTTP→HTTPS redirect, served by Vercel (Hobby plan).
+- **Vercel project:** `kamel-ai-portfolio` in team VOID, connected to `kamelno/kamel-ai-portfolio`, production branch `main`. The first production deploy was triggered by a git push, which confirms automatic deployments.
+- **Tested in production:** 44/44 Playwright tests (desktop and mobile, axe accessibility, 404, contact form, headers), 0 broken external links, all images, CV PDF and OG image served, canonical and sitemap use the live domain, LCP 1.1 s on throttled mobile, CLS 0.
+
 ## Blocked by missing credentials or decisions
 
-- **Vercel deployment:** needs your Vercel login. The project needs no configuration; follow `documentation/DEPLOYMENT_GUIDE.md` (about 3 minutes once the repository is on GitHub). **The site is not live yet.**
 - **Contact email delivery:** needs a free Resend API key. Until then the form tells visitors to use LinkedIn.
 - **Public email address:** none shown until you choose one.
 

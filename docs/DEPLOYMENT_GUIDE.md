@@ -1,5 +1,14 @@
 # Deployment guide
 
+## Current deployment
+
+- Live: https://kamel-ai-portfolio.vercel.app
+- Vercel project: `kamel-ai-portfolio` (team VOID, Hobby plan), Git-connected to `kamelno/kamel-ai-portfolio`, production branch `main`. Every push to `main` deploys to production; other branches get preview URLs.
+- Environment variables: none set. The canonical URL comes from Vercel's `VERCEL_PROJECT_PRODUCTION_URL`. Add the Resend variables only when you want the form to deliver email.
+- Team and per-deployment URLs (`*-void-07ff.vercel.app`) are behind Vercel's default Deployment Protection; the public address is the one above.
+
+## How it was set up
+
 Recommended host: **Vercel, Hobby (free) plan**. It runs Next.js natively, including the `/api/contact` function, and needs no extra configuration in this repository.
 
 ## Before publishing (checklist)

@@ -66,3 +66,18 @@ Local-server numbers exclude real CDN latency. Measure again on the deployed URL
 - **Real email delivery:** no Resend key is configured (by design, until the owner creates one). The 503 path is tested; the success path is unit-tested only up to the provider call.
 - **Firefox and Safari engines:** only Chromium was installed. The site uses standard CSS and HTML and no browser-specific APIs.
 - **Lead qualifier (103) and energy optimizer (8) test counts** come from those repositories' READMEs and were not re-run here.
+
+## Production verification (https://kamel-ai-portfolio.vercel.app)
+
+Run after the first Vercel deployment on 31 December 2026, against the live URL (`BASE_URL=https://kamel-ai-portfolio.vercel.app npx playwright test`).
+
+| Check | Result |
+|---|---|
+| Playwright suite (desktop + mobile, includes axe) | **44 passed**, 2 skipped by design |
+| External links (`scripts/check-links.mjs`) | 11 links, 0 failed (LinkedIn and Upwork bot-blocked as expected) |
+| Assets | CV PDF, project screenshot (original and `/_next/image` optimized), OG image and icon all 200 |
+| HTTPS | Valid; `http://` returns 308 to `https://`; HSTS set |
+| Security headers | CSP, X-Frame-Options DENY, nosniff present on the live response |
+| SEO | Canonical, `og:url`, `og:image`, sitemap and robots all use `https://kamel-ai-portfolio.vercel.app` |
+| Performance (`scripts/perf.mjs`, from Egypt to the Vercel edge) | Throttled mobile LCP 1.13 s (home), 1.36 s (case study); desktop LCP 0.44 s; CLS 0; ≈282 KB |
+| Console errors | None (home and case studies) |

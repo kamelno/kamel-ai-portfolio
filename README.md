@@ -3,6 +3,10 @@
 Personal portfolio for Kamel Mohamed Kamel, AI Engineering student at Galala University (Suez, Egypt).
 It presents his automation projects with honest status labels, architecture diagrams and links to the code.
 
+**Live site: [kamel-ai-portfolio.vercel.app](https://kamel-ai-portfolio.vercel.app)**  ·  [CV (PDF)](https://kamel-ai-portfolio.vercel.app/cv/Kamel-Mohamed-CV.pdf)  ·  [Screen recordings](https://github.com/kamelno/kamel-ai-portfolio/releases/tag/media-2026-12-31)
+
+[![Deployed on Vercel](https://img.shields.io/badge/deployed%20on-Vercel-000?logo=vercel)](https://kamel-ai-portfolio.vercel.app)
+
 ![Home page](portfolio-media/screenshots/desktop/home-hero-light-1440.png)
 
 ## What's inside

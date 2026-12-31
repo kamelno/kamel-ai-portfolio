@@ -28,7 +28,7 @@ Upwork's editor enforces its own limits. The numbers below are the documented on
 >
 > I'm an AI Engineering student at Galala University, Egypt, working on Cairo time (UTC+2).
 >
-> Portfolio: [YOUR LIVE URL]
+> Portfolio: https://kamel-ai-portfolio.vercel.app
 
 ## Portfolio items (title max 70 characters; description max 600 characters)
 

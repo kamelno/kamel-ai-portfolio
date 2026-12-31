@@ -14,19 +14,20 @@ Tick each item yourself. Nothing below has been published yet.
 - [x] Public repository created: https://github.com/kamelno/kamel-ai-portfolio
 - [x] Topics added
 - [ ] Upload `github/github-social.png` under Settings → Social preview
-- [ ] After deploying: set the repository's About → Website to the live URL
+- [x] Repository website set to https://kamel-ai-portfolio.vercel.app
 - [x] Videos uploaded to release `media-2026-12-31`
 
-## 3. Vercel (needs your login)
-- [ ] Sign in to vercel.com with GitHub (free Hobby plan; no payment details needed)
-- [ ] Import `kamel-ai-portfolio`, deploy, and open the live URL on a phone and a laptop
+## 3. Vercel
+- [x] Deployed on the free Hobby plan: https://kamel-ai-portfolio.vercel.app, with automatic deploys from `main`
+- [ ] Open the live URL on your own phone and laptop
+- [ ] Turn on Vercel two-factor authentication
 - [ ] Optional: add the Resend variables so the contact form delivers to your inbox
 
 ## 4. LinkedIn (you publish)
 - [ ] Choose headline option A or B
 - [ ] Update About, upload the banner, add the four Featured links
 - [ ] Add the certification entry and pin the skills
-- [ ] Replace `[YOUR LIVE URL]` and publish the announcement post with the captioned video
+- [ ] Publish the announcement post (live URL already filled in) with the captioned video
 
 ## 5. Upwork (you publish)
 - [ ] Optionally refresh the overview

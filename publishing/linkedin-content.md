@@ -30,17 +30,17 @@ Note: your saved branding decision was "AI Engineering Student" as the LinkedIn 
 >
 > I'm open to remote internships, AI automation projects, international training programs and research opportunities.
 >
-> Portfolio: [YOUR LIVE URL]
+> Portfolio: https://kamel-ai-portfolio.vercel.app
 > GitHub: github.com/kamelno
 
 ## Featured section (add as "Link" items)
 
 | Title | URL | Image to upload |
 |---|---|---|
-| Portfolio: Kamel Mohamed Kamel | [YOUR LIVE URL] | `social-assets/linkedin-post.png` |
-| AI Lead Qualification Agent | [LIVE URL]/projects/ai-lead-qualifier | `social-assets/showcase-ai-lead-qualifier.png` |
-| Restaurant AI Customer Service Assistant | [LIVE URL]/projects/restaurant-ai-assistant | `social-assets/showcase-restaurant-ai-assistant.png` |
-| Smart Renewable Energy Optimizer | [LIVE URL]/projects/smart-energy-optimizer | `social-assets/showcase-smart-energy-optimizer.png` |
+| Portfolio: Kamel Mohamed Kamel | https://kamel-ai-portfolio.vercel.app | `social-assets/linkedin-post.png` |
+| AI Lead Qualification Agent | https://kamel-ai-portfolio.vercel.app/projects/ai-lead-qualifier | `social-assets/showcase-ai-lead-qualifier.png` |
+| Restaurant AI Customer Service Assistant | https://kamel-ai-portfolio.vercel.app/projects/restaurant-ai-assistant | `social-assets/showcase-restaurant-ai-assistant.png` |
+| Smart Renewable Energy Optimizer | https://kamel-ai-portfolio.vercel.app/projects/smart-energy-optimizer | `social-assets/showcase-smart-energy-optimizer.png` |
 
 ## Banner
 
@@ -59,7 +59,7 @@ Python · FastAPI · n8n · Large Language Models (LLM) · AI Agents · Prompt E
 
 ## Announcement post (max 3,000 characters)
 
-> I've published my portfolio: [YOUR LIVE URL]
+> I've published my portfolio: https://kamel-ai-portfolio.vercel.app
 >
 > It collects the automation systems I've built this year as an AI Engineering student at Galala University. Each project is written up with the problem, the architecture and an honest status:
 >
