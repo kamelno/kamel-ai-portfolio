@@ -22,8 +22,8 @@ export function Hero() {
           </p>
 
           <h1 id="hero-title" className="mt-6 font-semibold leading-[0.95] tracking-[-0.04em]">
-            <span className="block text-[clamp(2.75rem,7.5vw,5.75rem)]">Kamel Mohamed</span>
-            <span className="block text-[clamp(2.75rem,7.5vw,5.75rem)] text-muted">Kamel</span>
+            <span className="block text-[clamp(2.6rem,6.4vw,5rem)]">Kamel Mohamed</span>
+            <span className="block text-[clamp(2.6rem,6.4vw,5rem)]">Kamel</span>
           </h1>
           <p className="mt-6 text-xl font-medium tracking-tight sm:text-2xl">{profile.title}</p>
 

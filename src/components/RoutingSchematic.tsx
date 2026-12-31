@@ -4,9 +4,9 @@
  * reduced-motion users see the finished diagram.
  */
 
-const NODE_W = 168;
+const NODE_W = 176;
 const NODE_H = 40;
-const CX = 240;
+const CX = 190;
 
 const stages = [
   { y: 8, title: "Injection guard", sub: "14 patterns, pre-LLM" },
@@ -15,9 +15,9 @@ const stages = [
 ];
 
 const outputs = [
-  { x: 80, title: "Hot", sub: "Slack handoff", active: true },
-  { x: 240, title: "Warm", sub: "Arabic reply", active: false },
-  { x: 400, title: "Cold", sub: "Follow-up", active: false },
+  { x: 62, title: "Hot", sub: "Slack handoff", active: true },
+  { x: 190, title: "Warm", sub: "Arabic reply", active: false },
+  { x: 318, title: "Cold", sub: "Follow-up", active: false },
 ];
 
 const d = (i: number) => ({ animationDelay: `${0.25 + i * 0.32}s` });
@@ -41,7 +41,7 @@ export function RoutingSchematic() {
         </div>
 
         <svg
-          viewBox="0 0 480 310"
+          viewBox="0 0 380 300"
           overflow="visible"
           className="mt-2 w-full"
           role="img"
@@ -89,10 +89,10 @@ export function RoutingSchematic() {
                 stroke="var(--ink)"
                 strokeWidth="1.25"
               />
-              <text x={CX} y={s.y + 17} textAnchor="middle" fontSize="13.5" fontWeight="600" fill="var(--ink)">
+              <text x={CX} y={s.y + 17} textAnchor="middle" fontSize="14" fontWeight="600" fill="var(--ink)">
                 {s.title}
               </text>
-              <text x={CX} y={s.y + 32} textAnchor="middle" fontSize="11.5" fill="var(--muted)">
+              <text x={CX} y={s.y + 32} textAnchor="middle" fontSize="12" fill="var(--muted)">
                 {s.sub}
               </text>
             </g>
@@ -101,9 +101,9 @@ export function RoutingSchematic() {
           {outputs.map((o) => (
             <g key={o.title} className="route-node" style={d(4)}>
               <rect
-                x={o.x - 66}
+                x={o.x - 60}
                 y={240}
-                width={132}
+                width={120}
                 height={46}
                 rx="8"
                 fill={o.active ? "var(--signal)" : "var(--paper)"}
@@ -114,13 +114,13 @@ export function RoutingSchematic() {
                 x={o.x}
                 y={259}
                 textAnchor="middle"
-                fontSize="13.5"
+                fontSize="14"
                 fontWeight="600"
                 fill={o.active ? "var(--paper)" : "var(--muted)"}
               >
                 {o.title}
               </text>
-              <text x={o.x} y={276} textAnchor="middle" fontSize="11.5" fill={o.active ? "var(--paper)" : "var(--muted)"}>
+              <text x={o.x} y={276} textAnchor="middle" fontSize="12" fill={o.active ? "var(--paper)" : "var(--muted)"}>
                 {o.sub}
               </text>
             </g>

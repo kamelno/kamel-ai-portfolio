@@ -117,6 +117,12 @@ export const projects: Project[] = [
       "Customers cannot change their own booking; no email or SMS notifications.",
     ],
     repoUrl: "https://github.com/kamelno/Restaurant-AI-Customer-Service-Chatbot",
+    screenshot: {
+      src: "/projects/restaurant-assistant-demo.png",
+      alt: "The assistant running locally in demo mode, answering an opening-hours question and recommending a vegetarian main from the sample menu.",
+      width: 1280,
+      height: 820,
+    },
     featured: true,
     detailPage: true,
   },
