@@ -9,7 +9,7 @@
 | Screenshots, 3 videos (MP4 with captions), GIF, social and Upwork images | **Captured from the real site** |
 | Documentation (9 documents) | **Done** |
 | LinkedIn and Upwork content | **Prepared, awaiting your approval** (nothing posted) |
-| Public GitHub repository | **Awaiting your approval** (`gh` is signed in as `kamelno`) |
+| Public GitHub repository | **Published:** https://github.com/kamelno/kamel-ai-portfolio (media in release `media-2026-12-31`) |
 | Vercel deployment | **Blocked:** needs your Vercel login (free Hobby plan) |
 | Contact form email delivery | **Blocked:** needs a Resend API key and your chosen inbox |
 | Public email on the site | **Waiting for you to pick one** (none published) |
@@ -33,7 +33,7 @@ Step-by-step instructions for each: [CONTENT_UPDATE_GUIDE.md](CONTENT_UPDATE_GUI
 
 ## Next steps, in order
 
-1. **Approve publishing the repository** as public `github.com/kamelno/kamel-ai-portfolio`. Source, docs, screenshots and the CV PDF go in; videos go in a GitHub Release, not the repository.
+1. On GitHub, upload `portfolio-media/social-media-assets/github-social.png` under Settings → General → Social preview (no API exists for this).
 2. **Deploy on Vercel:** sign in with GitHub, import the repository, deploy (about 3 minutes, DEPLOYMENT_GUIDE Option A).
 3. Put the live URL into the LinkedIn and Upwork packages (`[YOUR LIVE URL]`), then publish them yourself or ask for help field by field.
 4. Optional: create a Resend key so the contact form delivers to your inbox.

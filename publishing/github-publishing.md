@@ -1,6 +1,6 @@
 # GitHub publishing plan
 
-Status: **awaiting approval.** Nothing has been pushed.
+Status: **published 31 Dec 2026** at https://github.com/kamelno/kamel-ai-portfolio, with media release `media-2026-12-31`. Remaining manual step: upload the social preview image.
 
 Account: `kamelno` (the `gh` CLI is authenticated locally).
 
@@ -20,7 +20,7 @@ Source, tests, scripts, docs, publishing copy, screenshots (≈18 MB), brand PNG
 
 `.env*` files, `node_modules`, `.next`, MP4/GIF media (git-ignored; proposed for a GitHub Release `media-2026-12-31` instead, about 34 MB in total).
 
-## Commands that will run after your approval
+## Commands that were run
 
 ```bash
 gh repo create kamelno/kamel-ai-portfolio --public --source . --remote origin \

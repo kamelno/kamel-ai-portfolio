@@ -16,11 +16,11 @@ Date: 31 December 2026
 - **GIF preview** (10 s) and a video thumbnail.
 - **Brand assets:** LinkedIn banner and post image, GitHub social preview, 3 Upwork thumbnails, 3 square project showcases, all in the site's identity.
 - **Documentation:** README plus 8 documents in `documentation/`.
-- **Git:** local repository with 4 commits on `main`, authored as "Kamel Mohamed" with your GitHub no-reply email.
+- **Git:** commits on `main`, authored as "Kamel Mohamed" with your GitHub no-reply email.
+- **GitHub (published 31 Dec 2026, with your approval):** https://github.com/kamelno/kamel-ai-portfolio (public; topics set). Videos, captions and GIF are in the release https://github.com/kamelno/kamel-ai-portfolio/releases/tag/media-2026-12-31. Verified: remote `main` matches the local commit, 103 files, no secrets.
 
 ## Prepared, awaiting your approval
 
-- **Public GitHub repository** `kamelno/kamel-ai-portfolio` (the `gh` CLI is signed in as kamelno). Videos would go to a GitHub Release, not into the repository.
 - **LinkedIn package:** two headline options, About, Featured, banner, skills, certification entry, announcement post (`linkedin-content/`).
 - **Upwork package:** overview refresh, 3 portfolio items within the field limits, thumbnails, 15 skills (`upwork-content/`).
 

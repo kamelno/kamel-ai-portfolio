@@ -11,9 +11,11 @@ Tick each item yourself. Nothing below has been published yet.
 - [ ] Optional: send a real professional photo and any other verified certificates
 
 ## 2. GitHub (needs your approval)
-- [ ] Approve creating the public repository `kamelno/kamel-ai-portfolio`
-- [ ] After pushing: set the About website to the live URL, add topics (`portfolio`, `nextjs`, `ai-automation`), and upload `github/github-social.png` under Settings → Social preview
-- [ ] Approve uploading the MP4 videos to a GitHub Release (they are kept out of the repository)
+- [x] Public repository created: https://github.com/kamelno/kamel-ai-portfolio
+- [x] Topics added
+- [ ] Upload `github/github-social.png` under Settings → Social preview
+- [ ] After deploying: set the repository's About → Website to the live URL
+- [x] Videos uploaded to release `media-2026-12-31`
 
 ## 3. Vercel (needs your login)
 - [ ] Sign in to vercel.com with GitHub (free Hobby plan; no payment details needed)
