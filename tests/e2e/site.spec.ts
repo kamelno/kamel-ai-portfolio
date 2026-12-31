@@ -122,3 +122,11 @@ test("contact API rejects bad input", async ({ request }) => {
   const bad = await request.post("/api/contact", { data: Buffer.from("{not json"), headers: { "content-type": "application/json" } });
   expect(bad.status()).toBe(400);
 });
+
+test("opening a case study from mid-page lands at the top", async ({ page }) => {
+  await page.goto("/");
+  await page.locator("#projects article").first().scrollIntoViewIfNeeded();
+  await page.locator("#projects article").first().getByRole("link", { name: /Read the case study/ }).click();
+  await page.waitForURL(/\/projects\/ai-lead-qualifier$/);
+  await expect.poll(() => page.evaluate(() => window.scrollY), { timeout: 3000 }).toBeLessThan(10);
+});

@@ -1,36 +1,62 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Kamel Mohamed Kamel: AI Automation Engineer portfolio
 
-## Getting Started
+Personal portfolio for Kamel Mohamed Kamel, AI Engineering student at Galala University (Suez, Egypt).
+It presents his automation projects with honest status labels, architecture diagrams and links to the code.
 
-First, run the development server:
+![Home page](portfolio-media/screenshots/desktop/home-hero-light-1440.png)
+
+## What's inside
+
+- **Home page**: hero with the lead-qualifier routing diagram, About, Skills (each skill names the project that proves it), filterable Projects, Education and certificates, availability, Contact.
+- **Case studies** at `/projects/<slug>` for the three strongest projects: problem, solution, architecture in data-flow order, features, evidence, known limits.
+- **Printable CV** at `/cv`, generated from the same content files and exported to `public/cv/Kamel-Mohamed-CV.pdf`.
+- **Contact form** with validation, honeypot, timing check and rate limiting. It delivers through Resend when configured and says so plainly when it isn't.
+- Light and dark themes, custom 404, SEO metadata, Open Graph image, sitemap, robots, JSON-LD, security headers.
+
+## Stack
+
+Next.js 16 (App Router) · TypeScript · Tailwind CSS 4 · lucide-react · Vitest · Playwright · axe-core.
+No database and no client-side analytics. The only server code is the contact endpoint.
+
+## Quick start
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev          # http://localhost:3000
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Production build:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+npm start
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Checks
 
-## Learn More
+```bash
+npm run check        # lint + typecheck + unit tests + production build
+npm run test:e2e     # Playwright: desktop + mobile, includes accessibility (axe)
+```
 
-To learn more about Next.js, take a look at the following resources:
+## Editing content
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+All text lives in `src/content/`. You don't need to touch components to update the biography, projects, skills or certificates.
+See [docs/CONTENT_UPDATE_GUIDE.md](docs/CONTENT_UPDATE_GUIDE.md).
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Documentation
 
-## Deploy on Vercel
+| Document | Purpose |
+|---|---|
+| [PROJECT_ARCHITECTURE.md](docs/PROJECT_ARCHITECTURE.md) | Structure, data flow, decisions |
+| [DESIGN_SYSTEM.md](docs/DESIGN_SYSTEM.md) | Color, type, spacing, components |
+| [SETUP_GUIDE.md](docs/SETUP_GUIDE.md) | Local setup and scripts |
+| [DEPLOYMENT_GUIDE.md](docs/DEPLOYMENT_GUIDE.md) | Vercel deployment and contact email |
+| [CONTENT_UPDATE_GUIDE.md](docs/CONTENT_UPDATE_GUIDE.md) | Updating bio, projects, skills, CV, images |
+| [TESTING_REPORT.md](docs/TESTING_REPORT.md) | What was tested and the results |
+| [SECURITY_NOTES.md](docs/SECURITY_NOTES.md) | Headers, secrets, privacy choices |
+| [PROJECT_HANDOVER.md](docs/PROJECT_HANDOVER.md) | Status, open items, next steps |
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Code: MIT. Written content, CV and images: © Kamel Mohamed Kamel, all rights reserved.

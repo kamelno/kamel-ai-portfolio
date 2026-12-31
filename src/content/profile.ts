@@ -50,7 +50,12 @@ export const profile = {
   /** Path under /public for a real photo. null shows the initials monogram. */
   photo: null as string | null,
 
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  /** Canonical origin. Set NEXT_PUBLIC_SITE_URL in production; Vercel's production URL is the fallback. */
+  siteUrl:
+    process.env.NEXT_PUBLIC_SITE_URL ??
+    (process.env.VERCEL_PROJECT_PRODUCTION_URL
+      ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+      : "http://localhost:3000"),
 } as const;
 
 export const opportunities = [
