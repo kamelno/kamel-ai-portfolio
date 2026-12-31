@@ -52,3 +52,5 @@ next-env.d.ts
 /reports/capture-log.txt
 /reports/*.report.html
 /reports/*.report.json
+
+.vercel
