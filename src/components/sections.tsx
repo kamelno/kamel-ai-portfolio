@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { ArrowUpRight, BadgeCheck, GraduationCap, Users } from "lucide-react";
 import { opportunities, profile } from "@/content/profile";
 import { skillGroups, type SkillLevel } from "@/content/skills";
@@ -13,14 +14,26 @@ export function About() {
             <p key={p.slice(0, 24)}>{p}</p>
           ))}
         </div>
-        <dl className="space-y-5 border-t border-rule pt-5 md:col-span-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">
-          {profile.facts.map((f) => (
-            <div key={f.term}>
-              <dt className="text-[14px] text-muted">{f.term}</dt>
-              <dd className="mt-1 text-[15.5px] leading-snug">{f.detail}</dd>
-            </div>
-          ))}
-        </dl>
+        <div className="border-t border-rule pt-6 md:col-span-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">
+          {profile.photo && (
+            <Image
+              src={profile.photo.src}
+              alt={profile.photo.alt}
+              width={profile.photo.width}
+              height={profile.photo.height}
+              sizes="(min-width: 768px) 220px, 176px"
+              className="mb-7 h-auto w-44 rounded-2xl border border-rule bg-surface md:w-full md:max-w-[220px]"
+            />
+          )}
+          <dl className="space-y-5">
+            {profile.facts.map((f) => (
+              <div key={f.term}>
+                <dt className="text-[14px] text-muted">{f.term}</dt>
+                <dd className="mt-1 text-[15.5px] leading-snug">{f.detail}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
       </div>
     </Section>
   );

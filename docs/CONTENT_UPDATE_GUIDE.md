@@ -68,7 +68,7 @@ Commit the new PDF. To use a hand-made CV instead, replace the PDF at the same p
 
 ## Photo
 
-There is no photo on the site yet. To add one, save a square, professionally lit image as `public/kamel.jpg` (at least 800×800) and ask a developer to place it in the About facts column. The `profile.photo` field is reserved for this.
+The photo in the About section is `public/kamel-mohamed.jpg`, a 360×445 (about 4:5) crop of the original with no retouching and no metadata. To replace it, save a new portrait crop under the same name (or a new name) and update `profile.photo` in `src/content/profile.ts`: `src`, `width`, `height` (the real pixel size) and `alt`. Set `photo` to `null` to hide it. Next.js serves resized WebP/AVIF versions automatically.
 
 ## Contact email
 

@@ -27,6 +27,10 @@ describe("content integrity", () => {
       if (p.screenshot) expect(existsSync(join("public", p.screenshot.src)), p.screenshot.src).toBe(true);
     }
     if (profile.cvPath) expect(existsSync(join("public", profile.cvPath))).toBe(true);
+    if (profile.photo) {
+      expect(existsSync(join("public", profile.photo.src))).toBe(true);
+      expect(profile.photo.alt.length).toBeGreaterThan(10);
+    }
   });
 
   it("uses https links only", () => {
