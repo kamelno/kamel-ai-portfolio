@@ -30,5 +30,6 @@ cp "$ROOT/docs/"*.md "$OUT/documentation/"
 cp "$ROOT/docs/"*.md "$OUT/reports/" 2>/dev/null && find "$OUT/reports" -name "*.md" ! -name "TESTING_REPORT.md" ! -name "SECURITY_NOTES.md" -delete
 cp "$ROOT/reports/"* "$OUT/reports/" 2>/dev/null || true
 cp "$ROOT/publishing/"*.md "$OUT/" 2>/dev/null || true
+mv "$OUT/github-publishing.md" "$OUT/github/"
 rm -f "$OUT/linkedin-content.md" "$OUT/upwork-content.md" "$OUT/bios-and-introductions.md"
 echo "Assembled $OUT"
