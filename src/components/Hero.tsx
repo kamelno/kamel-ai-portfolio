@@ -62,7 +62,7 @@ export function Hero() {
         </div>
 
         {profile.photo && (
-          <div className="lg:col-span-5">
+          <div className="lg:col-span-5 lg:self-center">
             <HeroPortrait {...profile.photo} />
           </div>
         )}

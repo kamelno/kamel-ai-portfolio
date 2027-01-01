@@ -68,7 +68,7 @@ Commit the new PDF. To use a hand-made CV instead, replace the PDF at the same p
 
 ## Photo
 
-The hero shows `public/kamel-mohamed-portrait.png`: a 620×920 transparent PNG cut out of the original photo with the local BiRefNet-portrait model (rembg), head to hips with both hands, no retouching and no metadata. The full-figure cutout is kept in `portfolio-media/social-media-assets/kamel-portrait-cutout-full.png`. `HeroPortrait.tsx` places it on a navy disc with a faint teal glow. To replace it, export a new transparent PNG and update `profile.photo` in `src/content/profile.ts` (`src`, `width`, `height` as real pixel size, `alt`). Set `photo` to `null` to hide it. Next.js serves resized WebP versions with transparency automatically.
+The hero shows `public/kamel-mohamed-portrait-chest.png`: a 440×440 chest-up transparent PNG, cropped at native resolution (no scaling) from the full-figure master `portfolio-media/social-media-assets/kamel-portrait-cutout-full.png`. The master was cut out of the original photo with the local BiRefNet-portrait model (rembg), with no retouching and no metadata. `HeroPortrait.tsx` places the crop on a navy disc with a faint teal glow and clips the chest along the disc's curve. To replace it, export a new transparent PNG and update `profile.photo` in `src/content/profile.ts` (`src`, `width`, `height` as real pixel size, `alt`). Set `photo` to `null` to hide it. Next.js serves resized WebP versions with transparency automatically.
 
 ## Contact email
 
