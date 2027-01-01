@@ -47,12 +47,12 @@ export const profile = {
   /** Path under /public. Set to null to hide the Download CV button. */
   cvPath: "/cv/Kamel-Mohamed-CV.pdf" as string | null,
 
-  /** Real photo under /public, shown in the About section. Set to null to hide it. */
+  /** Transparent cut-out portrait under /public, shown in the hero. Set to null to hide it. */
   photo: {
-    src: "/kamel-mohamed.jpg",
-    alt: "Kamel Mohamed Kamel smiling, wearing a burgundy hoodie, in front of a stone wall",
-    width: 360,
-    height: 445,
+    src: "/kamel-mohamed-portrait.png",
+    alt: "Portrait of Kamel Mohamed Kamel, smiling, in a burgundy hoodie",
+    width: 620,
+    height: 920,
   } as { src: string; alt: string; width: number; height: number } | null,
 
   /** Canonical origin. Set NEXT_PUBLIC_SITE_URL in production; Vercel's production URL is the fallback. */

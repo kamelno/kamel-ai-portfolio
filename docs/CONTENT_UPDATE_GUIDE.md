@@ -68,7 +68,7 @@ Commit the new PDF. To use a hand-made CV instead, replace the PDF at the same p
 
 ## Photo
 
-The photo in the About section is `public/kamel-mohamed.jpg`, a 360×445 (about 4:5) crop of the original with no retouching and no metadata. To replace it, save a new portrait crop under the same name (or a new name) and update `profile.photo` in `src/content/profile.ts`: `src`, `width`, `height` (the real pixel size) and `alt`. Set `photo` to `null` to hide it. Next.js serves resized WebP/AVIF versions automatically.
+The hero shows `public/kamel-mohamed-portrait.png`: a 620×920 transparent PNG cut out of the original photo with the local BiRefNet-portrait model (rembg), head to hips with both hands, no retouching and no metadata. The full-figure cutout is kept in `portfolio-media/social-media-assets/kamel-portrait-cutout-full.png`. `HeroPortrait.tsx` places it on a navy disc with a faint teal glow. To replace it, export a new transparent PNG and update `profile.photo` in `src/content/profile.ts` (`src`, `width`, `height` as real pixel size, `alt`). Set `photo` to `null` to hide it. Next.js serves resized WebP versions with transparency automatically.
 
 ## Contact email
 

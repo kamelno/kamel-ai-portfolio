@@ -1,6 +1,6 @@
 import { Download, MapPin } from "lucide-react";
 import { profile } from "@/content/profile";
-import { RoutingSchematic } from "./RoutingSchematic";
+import { HeroPortrait } from "./HeroPortrait";
 import { GitHubIcon, LinkedInIcon, UpworkIcon } from "./BrandIcons";
 import { buttonStyles } from "./ui";
 
@@ -61,9 +61,11 @@ export function Hero() {
           </ul>
         </div>
 
-        <div className="lg:col-span-5 lg:pt-4">
-          <RoutingSchematic />
-        </div>
+        {profile.photo && (
+          <div className="lg:col-span-5">
+            <HeroPortrait {...profile.photo} />
+          </div>
+        )}
       </div>
     </section>
   );

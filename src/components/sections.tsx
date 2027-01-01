@@ -1,9 +1,9 @@
-import Image from "next/image";
 import { ArrowUpRight, BadgeCheck, GraduationCap, Users } from "lucide-react";
 import { opportunities, profile } from "@/content/profile";
 import { skillGroups, type SkillLevel } from "@/content/skills";
 import { activities, certifications, education } from "@/content/credentials";
 import { LevelTag, Section } from "./ui";
+import { RoutingSchematic } from "./RoutingSchematic";
 
 export function About() {
   return (
@@ -15,16 +15,9 @@ export function About() {
           ))}
         </div>
         <div className="border-t border-rule pt-6 md:col-span-3 md:border-l md:border-t-0 md:pl-6 md:pt-0">
-          {profile.photo && (
-            <Image
-              src={profile.photo.src}
-              alt={profile.photo.alt}
-              width={profile.photo.width}
-              height={profile.photo.height}
-              sizes="(min-width: 768px) 220px, 176px"
-              className="mb-7 h-auto w-44 rounded-2xl border border-rule bg-surface md:w-full md:max-w-[220px]"
-            />
-          )}
+          <div className="mb-8 max-w-[380px]">
+            <RoutingSchematic />
+          </div>
           <dl className="space-y-5">
             {profile.facts.map((f) => (
               <div key={f.term}>
